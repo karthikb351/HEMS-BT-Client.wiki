@@ -13,11 +13,11 @@ Commands from the App to Arduino:
 `Q` to turn ON Socket 1
 `W` to turn OFF Socket 1
 
-`E` to turn ON Socket 1
-`R` to turn OFF Socket 1
+`E` to turn ON Socket 2
+`R` to turn OFF Socket 2
 
-`T` to turn ON Socket 1
-`Y` to turn OFF Socket 1
+`T` to turn ON Socket 3
+`Y` to turn OFF Socket 3
 
 `A` to turn ON light
 `S` to turn OFF light
