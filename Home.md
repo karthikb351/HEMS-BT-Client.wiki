@@ -25,10 +25,12 @@ Commands from the App to Arduino:
 `D` to turn ON fan
 `F` to turn OFF fan
 
-Tariff: 
+### Tariff
 
-0700 hrs to 1100 hrs & 1830 hrs to 2230 hrs- Rs. 7/kWh
-1100 hrs to 1830 hrs - Rs. 6.30/kWh
-2230 hrs to 0700 hrs - Rs. 4.50/kWh
-
-
+| *Start Time* | *End Time* | *Tariff* |
+|--------------|------------|----------|
+| 0700         | 1100       | 7.0      |
+| 1100         | 1800       | 6.3      |
+| 1800         | 2300       | 7.0      |
+| 2300         | 0700       | 4.5      |
+_*Tariff in Rs/kWh_
